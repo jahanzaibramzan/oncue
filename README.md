@@ -1,6 +1,6 @@
-# oncue
+# OnCue
 
-**Stay on cue in meetings, interviews and client calls.** oncue is a live copilot for AI coding agents.
+**Stay on cue in meetings, interviews and client calls.** OnCue is a live copilot for AI coding agents.
 It listens to your Google Meet, Zoom or Teams call on your own computer, notices when someone asks *you* a
 question, and puts a short suggested answer on screen within seconds. When the call ends it writes the
 notes: summary, decisions, actions.
@@ -75,15 +75,15 @@ skills/oncue/scripts/setup.sh         # one time: Python env + speech model
 
 Then, in your agent:
 
-1. *"Set up oncue."* It fills `~/oncue/CONTEXT.md` with you (your role, the project,
+1. *"Set up OnCue."* It fills `~/oncue/CONTEXT.md` with you (your role, the project,
    people, numbers you are happy to say) and asks for your name and jargon.
 2. Optional, before an important call: *"Prep for my call"* (or *"prep for my interview at ..."*) with
    your CV, the job ad or agenda and who you are meeting.
-3. Just before the call: *"Start oncue."* (Add *"I'm on speakers"* if you have no headphones, or
+3. Just before the call: *"Start OnCue."* (Add *"I'm on speakers"* if you have no headphones, or
    *"interview mode"* to switch mode.)
-4. Open `http://127.0.0.1:8765` next to the call, or ask for the floating window (*"start oncue with the
+4. Open `http://127.0.0.1:8765` next to the call, or ask for the floating window (*"start OnCue with the
    floating window"*, or `up.sh --float`).
-5. After the call: *"Stop oncue."* Notes land in `~/oncue/sessions/<date-time>/notes.md`.
+5. After the call: *"Stop OnCue."* Notes land in `~/oncue/sessions/<date-time>/notes.md`.
 
 Per-tool install details (plugin marketplace, Cursor, Codex, Gemini CLI, Copilot, Windsurf, `npx skills`):
 **[docs/setup.md](docs/setup.md)**.
@@ -151,7 +151,7 @@ multilingual model), `--model base.en`, `--answer` (`up.sh` only: also start the
 
 ## Own model (Ollama or an API)
 
-Without a coding agent, or to keep answers off the cloud, oncue can answer by itself:
+Without a coding agent, or to keep answers off the cloud, OnCue can answer by itself:
 
 ```bash
 ollama pull llama3.2                         # once; https://ollama.com

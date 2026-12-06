@@ -1,5 +1,5 @@
 #!/bin/bash
-# Shared paths and helpers for the oncue scripts. Sourced, not run.
+# Shared paths and helpers for the OnCue scripts. Sourced, not run.
 SKILL_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 HOME_DIR="${ONCUE_HOME:-$HOME/oncue}"
 RUN_DIR="$HOME_DIR/run"

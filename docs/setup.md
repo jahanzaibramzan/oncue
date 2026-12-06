@@ -1,7 +1,7 @@
 # Setup guide
 
 Three steps for every tool: **get the repo**, **install the skills where your agent looks for them**,
-**run the one-time setup**. Then ask your agent to *"set up oncue"*.
+**run the one-time setup**. Then ask your agent to *"set up OnCue"*.
 
 ```bash
 git clone https://github.com/khawarr404/oncue.git ~/oncue-repo
@@ -73,7 +73,7 @@ command -v pw-record notify-send python3
 
 ## 3. Fill your cheat sheet
 
-Ask your agent: *"Set up oncue."* It will:
+Ask your agent: *"Set up OnCue."* It will:
 
 - fill `~/oncue/CONTEXT.md` (role, project, people, numbers, weak spots) from what it knows and
   what you tell it,
@@ -87,12 +87,12 @@ The better the cheat sheet, the better the answers.
 | Say | What happens |
 |---|---|
 | *"Prep for my call"* | The agent asks for your CV, the job ad or agenda, the company and attendees, researches them and writes `prep.md`. |
-| *"Start oncue"* | Listener, question watcher and dashboard start. Open `http://127.0.0.1:8765`. |
-| *"Start oncue with the floating window"* | The same, plus a small always-on-top answer window. |
+| *"Start OnCue"* | Listener, question watcher and dashboard start. Open `http://127.0.0.1:8765`. |
+| *"Start OnCue with the floating window"* | The same, plus a small always-on-top answer window. |
 | *"I'm on speakers"* | Starts with `--no-mic` so others are not transcribed twice. |
 | *"Interview mode"* | Switches the answer style (also `sales`, `client`, `standup`, `negotiation`, `meeting`). |
 | *"Check transcript"* | The agent reads recent lines and answers anything it missed. |
-| *"Stop oncue"* | Stops listening and writes `notes.md`. |
+| *"Stop OnCue"* | Stops listening and writes `notes.md`. |
 
 ### Prep for a call
 
@@ -129,7 +129,7 @@ seconds, like any other.
 ### Floating answer window
 
 A small window that stays on top of the call and shows the latest suggested answer (large), the question it
-answers, whether oncue is listening and the mode. Open it with:
+answers, whether OnCue is listening and the mode. Open it with:
 
 ```bash
 skills/oncue/scripts/up.sh --float          # with everything else, or on its own:

@@ -1,6 +1,6 @@
 # Security
 
-oncue runs on your computer and handles private meeting audio and transcripts, so security reports are
+OnCue runs on your computer and handles private meeting audio and transcripts, so security reports are
 taken seriously.
 
 ## Reporting a problem

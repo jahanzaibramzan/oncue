@@ -1,6 +1,6 @@
 ---
 name: Feature request
-about: Suggest an idea for oncue
+about: Suggest an idea for OnCue
 labels: enhancement
 ---
 

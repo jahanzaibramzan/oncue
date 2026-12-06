@@ -3,7 +3,7 @@ name: oncue-paste
 description: Fast talking points during a live meeting, client call or interview when the user pastes a question or a rough transcript snippet. Works in any chat app on any operating system, no audio capture needed. Use when the user says "meeting mode", "paste mode", "help me answer this in my call", or pastes what someone just asked them in a meeting and wants a quick answer.
 ---
 
-# oncue (paste mode)
+# OnCue (paste mode)
 
 The user is in a live meeting. They paste a question, or a rough transcript of what was just said, often with
 typos. Speed and brevity matter more than completeness. (On Linux with PipeWire, the `oncue` skill

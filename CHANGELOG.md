@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- The name is written OnCue in the docs, dashboard, floating window and notifications. Commands, the
+  skill names, paths (`~/oncue`), `ONCUE_*` variables and the repo URL stay lowercase.
+
 ## 0.2.0 (2026-11-26)
 
 - Floating answer window (`scripts/float.py`, `up.sh --float`): a small always-on-top window with the

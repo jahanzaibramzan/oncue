@@ -35,7 +35,7 @@ ACTIONS = ("answer", "clarify", "recap", "followup")
 LOCAL_HOSTS = ("127.0.0.1", "localhost", "::1")
 MODE_NAME = re.compile(r"^[a-z0-9][a-z0-9_-]*$")
 
-PAGE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>oncue</title>
+PAGE = r"""<!doctype html><html lang="en"><head><meta charset="utf-8"><title>OnCue</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="color-scheme" content="dark">
 <meta name="oncue-token" content="__ONCUE_TOKEN__">
@@ -116,7 +116,7 @@ body.compact .act{padding:6px 10px;font-size:13px}
 </style></head><body>
 <div class="wrap">
 <header>
-  <div class="brand"><div class="logo">✦</div><span>oncue</span></div>
+  <div class="brand"><div class="logo">✦</div><span>OnCue</span></div>
   <div class="bar">
     <span class="pill" id="status"><span class="dot"></span><b id="stText">Connecting</b><span id="sess" class="hide-compact"></span></span>
     <span class="pill hide-compact" title="Speech model">Model <b id="model">–</b></span>
@@ -212,7 +212,7 @@ function render(s){
     $('na').textContent=n.say;$('na').classList.remove('empty');$('copyMain').hidden=false;
     if(lastAnswerKey!==null&&key!==lastAnswerKey){const box=$('now');box.classList.remove('flash');void box.offsetWidth;box.classList.add('flash');
       setTimeout(()=>box.classList.remove('flash'),5000);if(soundOn)chime(false);
-      if(document.hidden){document.title='● New answer · oncue';}}
+      if(document.hidden){document.title='● New answer · OnCue';}}
     lastAnswerKey=key;
   }else{lastAnswerKey=lastAnswerKey??'';$('nq').hidden=true;$('na').textContent=live?'Waiting for a question…':'No answers yet';$('na').classList.add('empty');$('copyMain').hidden=true}
   // Earlier answers
@@ -230,7 +230,7 @@ function render(s){
     if(follow)tx.scrollTop=tx.scrollHeight;}
   $('txinfo').textContent=s.lines.length?s.lines.length+' lines':'';
 }
-document.addEventListener('visibilitychange',()=>{if(!document.hidden)document.title='oncue'});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)document.title='OnCue'});
 async function tick(){try{const r=await fetch('/api/state',{cache:'no-store'});render(await r.json())}
   catch(e){$('status').classList.remove('live');$('stText').textContent='Dashboard offline'}}
 tick();setInterval(tick,1500);

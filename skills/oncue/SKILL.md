@@ -3,7 +3,7 @@ name: oncue
 description: Live copilot for meetings, interviews and client calls on Google Meet, Zoom, Teams or any call app on this computer. Transcribes the call locally (speaker output + mic), alerts the agent whenever someone asks a question, and shows a short suggested answer as a desktop pop-up and in the chat; at the end writes meeting notes (summary, decisions, actions). Use this whenever the user says "start oncue", "listen to my meeting", "listen to my interview", "help me answer in the meeting", "take notes during my call", "prep for my call", "interview mode" (or another mode), "stop oncue" (or "start/stop meeting assist"), or asks for live help, preparation or notes for a call that is about to start or is running, even if they don't name the skill.
 ---
 
-# oncue
+# OnCue
 
 Help the user during a live call: listen through a local transcript, suggest answers to questions people ask
 them, and write notes afterwards. Speech is transcribed on the user's machine and audio never leaves it; only transcript text you read
@@ -30,7 +30,7 @@ Then make the cheat sheet useful, because suggested answers can only be as good 
 is still the template, offer to fill it from what you already know about the user's project (this
 conversation, their docs, memory), and ask for their name for `name.txt` and names or terms for `vocab.txt`.
 
-## "Start oncue"
+## "Start OnCue"
 
 Pick the path that matches your tools. If the user is on speakers rather than headphones, pass `--no-mic`
 to the start script, otherwise their mic picks up the other people twice. With `--no-mic` only the name and
@@ -149,7 +149,7 @@ Before a call, build `prep.md` so answers are grounded in the user's real materi
 Never invent experience, employers, results or figures: anything not in the user's material stays out, or
 goes under watch-outs as a gap with an honest answer.
 
-## "Stop oncue"
+## "Stop OnCue"
 
 1. Run `$SKILL/scripts/stop.sh` (listener, watcher, answerer and the floating window; the dashboard keeps
    showing the meeting, `--all` stops it too). In Claude Code also stop the Monitor (TaskStop).

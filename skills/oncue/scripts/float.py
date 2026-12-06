@@ -136,7 +136,7 @@ def view(state, port, online=True):
     else:
         question, empty, key = "", True, ""
         if state is None:
-            answer = "The dashboard is not running. Start oncue (up.sh) or dashboard.py; this window keeps trying."
+            answer = "The dashboard is not running. Start OnCue (up.sh) or dashboard.py; this window keeps trying."
         elif live:
             answer = "Waiting for a question…"
         else:
@@ -226,7 +226,7 @@ class FloatWindow:
         self.view = view(None, port, online=False)
 
         root = self.root = tk.Tk(className="oncue-float")
-        root.title("oncue")
+        root.title("OnCue")
         root.configure(bg=BG)
         root.minsize(MIN_W, MIN_H)
         root.geometry(self.settings["geometry"])

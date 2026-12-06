@@ -37,4 +37,4 @@ for dir in "${TARGETS[@]}"; do
     echo "installed $name -> $dest"
   done
 done
-echo "Next: run skills/oncue/scripts/setup.sh once (Linux + PipeWire), or ask your agent to \"set up oncue\"."
+echo "Next: run skills/oncue/scripts/setup.sh once (Linux + PipeWire), or ask your agent to \"set up OnCue\"."

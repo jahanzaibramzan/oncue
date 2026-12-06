@@ -1,6 +1,6 @@
 {
   "name": "oncue",
-  "owner": { "name": "oncue contributors" },
+  "owner": { "name": "OnCue contributors" },
   "plugins": [
     {
       "name": "oncue",
